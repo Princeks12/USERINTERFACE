@@ -1,0 +1,26 @@
+//import './App.css'
+import Section1 from "./Section1"
+function App() {
+  let users=[{
+    img:"https://images.unsplash.com/photo-1600275669439-14e40452d20b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    intro: " ",
+    tag: "Satisfied"
+  },
+  {
+    img:"https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    intro: " ",
+    tag: "unstisfied"
+  },
+  {
+    img:"https://images.unsplash.com/photo-1600275669283-4bf2bb8a990c?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    intro: " ",
+    tag: " good"
+  }
+]
+  return (
+    <>
+      <Section1 users={users}></Section1>
+    </>
+  )
+}
+export default App
